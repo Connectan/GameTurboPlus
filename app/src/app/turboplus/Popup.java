@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.app.ActivityOptions;
 import android.content.ComponentName;

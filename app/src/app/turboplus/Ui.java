@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.content.Context;
 import android.content.res.ColorStateList;

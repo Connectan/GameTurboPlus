@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.content.ComponentName;
 import android.content.Context;
@@ -8,7 +8,7 @@ import android.text.TextUtils;
 
 /** オーバーレイをどこで出すか選ぶ。ユーザー補助が有効ならそちら（ゲーム中でも消えにくい）、無ければ通常の重ね表示。 */
 class Turbo {
-    static final String ACCESS = "com.connectan.gameturboplus/.TurboAccess";
+    static final String ACCESS = "app.turboplus/.TurboAccess";
 
     /** ユーザー補助サービスが有効か。 */
     static boolean accessEnabled(Context c) {

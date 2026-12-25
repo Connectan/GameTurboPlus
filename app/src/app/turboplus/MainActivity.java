@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -121,7 +121,7 @@ public class MainActivity extends Activity {
         super.onResume();
         if (accent != Ui.ACCENT) { recreate(); return; } // パネル側で eco / Turbo+ が変わった
         if (wantSettings) { wantSettings = false; getWindow().getDecorView().post(this::settings); }
-        panel.setChecked(prefs.panel() && Turbo.canOverlay(this));
+        panel.setChecked(prefs.panel() && Settings.canDrawOverlays(this));
         gaugeBox.setVisibility(prefs.gauges() ? View.VISIBLE : View.GONE);
         startMetrics();
         Turbo.sync(this);

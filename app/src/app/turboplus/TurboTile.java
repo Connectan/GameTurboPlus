@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.app.StatusBarManager;
 import android.content.Intent;

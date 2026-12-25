@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -48,6 +48,13 @@ class Prefs {
         return s.isEmpty() ? new ArrayList<>() : new ArrayList<>(Arrays.asList(s.split("\n")));
     }
     void apps(List<String> l) { p.edit().putString("apps", String.join("\n", l)).apply(); }
+    /** 指定パッケージのアプリが一覧に登録されているか（前景がゲームかの判定に使う）。 */
+    boolean hasPackage(String pkg) {
+        if (pkg == null) return false;
+        String pre = pkg + "/";
+        for (String s : apps()) if (s.startsWith(pre)) return true;
+        return false;
+    }
     void addApp(String key) {
         List<String> l = apps();
         if (!l.contains(key)) { l.add(key); apps(l); }

@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -19,7 +19,7 @@ import android.view.WindowManager;
  * ゲーム中はHuaweiに遮断されるので、ゲーム中も出したい場合はTurboAccessを使う。
  */
 public class PanelService extends Service {
-    static final String ACTION_BLACKOUT = "com.connectan.gameturboplus.BLACKOUT";
+    static final String ACTION_BLACKOUT = "app.turboplus.BLACKOUT";
     static PanelService instance;
     private Overlay overlay;
 

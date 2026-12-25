@@ -26,7 +26,7 @@
 パソコンから一度だけ許可します。アプリを入れ直したときは、もう一度必要です。
 
 ```bash
-adb shell pm grant com.connectan.gameturboplus android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant app.turboplus android.permission.WRITE_SECURE_SETTINGS
 ```
 
 ## 制限

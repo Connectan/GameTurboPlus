@@ -1,4 +1,4 @@
-package com.connectan.gameturboplus;
+package app.turboplus;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;

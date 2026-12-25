@@ -26,7 +26,7 @@ An Android app for HUAWEI phones. Pull the bar at the edge of the screen to get 
 Grant this once from a computer, and again after reinstalling the app.
 
 ```bash
-adb shell pm grant com.connectan.gameturboplus android.permission.WRITE_SECURE_SETTINGS
+adb shell pm grant app.turboplus android.permission.WRITE_SECURE_SETTINGS
 ```
 
 ## Limitations
