@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ゲームターボ＋</string>
+    <string name="panel_switch">引き出せるパネル</string>
+    <string name="settings">設定</string>
+    <string name="blackout_btn">画面を暗くする</string>
+    <string name="game_show_btn">ゲーム中にも出す</string>
+    <string name="official_turbo_btn">公式ゲームターボ</string>
+    <string name="search_hint">アプリを検索（タップで開く・長押しで固定/解除）</string>
+    <string name="edit">編集</string>
+    <string name="done">完了</string>
+    <string name="open_shape">開く形</string>
+    <string name="open_panel_desc">ゲームパネルを開く</string>
+    <string name="swipe_back">スワイプで戻る</string>
+    <string name="close">閉じる</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="open_settings_failed">設定を開けませんでした</string>
+    <string name="overlay_perm_toast">「ゲームターボ＋」の重ねて表示を許可してください</string>
+    <string name="blackout_toast">画面を暗くしました。スワイプで戻ります</string>
+    <string name="access_on_toast">有効です。ゲーム中も取っ手が出ます</string>
+    <string name="access_message">Huaweiのゲーム空間はゲーム中、他アプリの浮遊ウィンドウを隠します。ユーザー補助の「ゲームターボ＋」をオンにすると、ゲーム中でも取っ手を出せます。画面の文字は読み取りません。</string>
+    <string name="show_meter">メーターを表示する</string>
+    <string name="landscape_only">横画面のときだけ取っ手を出す</string>
+    <string name="handle_left">取っ手を左側に置く</string>
+    <string name="show_timing">取っ手を出すタイミング</string>
+    <string name="mode_always">常時</string>
+    <string name="mode_game_only">ゲーム中のみ</string>
+    <string name="mode_game_only_desc">画面が横向き（ゲーム中）のときだけ取っ手を出します。ユーザー補助は不要です。</string>
+    <string name="popup_shape">ポップアップの形</string>
+    <string name="auto_desc">「自動」はアプリの向きに合わせて開きます。</string>
+    <string name="size_label">大きさ %d%%</string>
+    <string name="pin_space">公式ゲーム空間をホームに置く</string>
+    <string name="pin_toast">確認画面が出たら「追加」を押してください</string>
+    <string name="perm_needed_title">権限が必要です</string>
+    <string name="pin_perm_message">アプリ情報の「権限」で「ホーム画面のショートカット」（桌面快捷方式）を許可してから、もう一度押してください。</string>
+    <string name="unpin_item">一覧から外す</string>
+    <string name="pin_item">一覧に追加</string>
+    <string name="pin_popup_home">ポップアップで開くアイコンをホームに置く</string>
+    <string name="open_failed">開けませんでした: %s</string>
+    <string name="charging">給電中</string>
+    <string name="unplugged">未接続</string>
+    <string name="battery">電池</string>
+    <string name="auto">自動</string>
+    <string name="access_label">ゲームターボ＋（ゲーム中の取っ手）</string>
+    <string name="access_desc">オンにすると、ゲーム中でも画面端に取っ手を出せます。Huaweiのゲーム空間が他アプリの浮遊ウィンドウを遮断するため、この権限で表示します。画面の文字は読み取りません。</string>
+    <string-array name="shape_names">
+        <item>横長</item>
+        <item>3:2</item>
+        <item>正方形</item>
+        <item>3:4</item>
+        <item>縦長</item>
+    </string-array>
+    <string name="official_open_failed">公式アプリを開けません: %s</string>
+    <string name="official_space">ゲーム空間</string>
+    <string name="official_turbo">ゲームターボ</string>
+    <string name="notif_channel">ゲームパネル</string>
+    <string name="notif_title">ゲームターボ＋ 待機中</string>
+    <string name="notif_text">画面の端の取っ手を引くとアプリを開けます</string>
+    <string name="tile_on">オン</string>
+    <string name="tile_off">オフ</string>
+    <string name="notch">ノッチを避ける</string>
+    <string name="notch_manual">手動</string>
+    <string name="notch_off">オフ</string>
+    <string name="notch_at">位置 %d%%</string>
+    <string name="notch_len">長さ %d%%</string>
+    <string name="notch_desc" formatted="false">横画面で取っ手とパネルをノッチからずらします。位置は縦に持ったときの左端が0%です。</string>
+    <string name="intro_on">有効になりました</string>
+    <string-array name="rate_names"><item>eco</item><item>Turbo+</item></string-array>
+</resources>

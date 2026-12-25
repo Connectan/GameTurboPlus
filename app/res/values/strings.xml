@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Game Turbo+</string>
+    <string name="panel_switch">Pull-out panel</string>
+    <string name="settings">Settings</string>
+    <string name="blackout_btn">Dim screen</string>
+    <string name="game_show_btn">Show during games</string>
+    <string name="official_turbo_btn">Official Game Turbo</string>
+    <string name="search_hint">Search apps (tap to open, long-press to pin/unpin)</string>
+    <string name="edit">Edit</string>
+    <string name="done">Done</string>
+    <string name="open_shape">Shape</string>
+    <string name="open_panel_desc">Open game panel</string>
+    <string name="swipe_back">Swipe to return</string>
+    <string name="close">Close</string>
+    <string name="open_settings">Open settings</string>
+    <string name="open_settings_failed">Couldn\'t open settings</string>
+    <string name="overlay_perm_toast">Please allow \"Game Turbo+\" to draw over other apps</string>
+    <string name="blackout_toast">Screen dimmed. Swipe to return</string>
+    <string name="access_on_toast">Enabled. The handle shows during games too</string>
+    <string name="access_message">Huawei\'s game space hides other apps\' floating windows during games. Turn on \"Game Turbo+\" in Accessibility to show the handle during games. It never reads screen text.</string>
+    <string name="show_meter">Show meters</string>
+    <string name="landscape_only">Show handle only in landscape</string>
+    <string name="handle_left">Put handle on the left</string>
+    <string name="show_timing">When to show the handle</string>
+    <string name="mode_always">Always</string>
+    <string name="mode_game_only">Games only</string>
+    <string name="mode_game_only_desc">Shows the handle only in landscape, where games run. No accessibility service needed.</string>
+    <string name="popup_shape">Popup shape</string>
+    <string name="auto_desc">\"Auto\" opens apps matching their own orientation.</string>
+    <string name="size_label">Size %d%%</string>
+    <string name="pin_space">Add official Game Space to Home</string>
+    <string name="pin_toast">When the confirm dialog appears, tap \"Add\"</string>
+    <string name="perm_needed_title">Permission needed</string>
+    <string name="pin_perm_message">Allow \"Home screen shortcut\" in this app\'s permissions, then try again.</string>
+    <string name="unpin_item">Remove from the list</string>
+    <string name="pin_item">Add to the list</string>
+    <string name="pin_popup_home">Add a popup icon to Home</string>
+    <string name="open_failed">Couldn\'t open: %s</string>
+    <string name="charging">Charging</string>
+    <string name="unplugged">Unplugged</string>
+    <string name="battery">Battery</string>
+    <string name="auto">Auto</string>
+    <string name="access_label">Game Turbo+ (in-game handle)</string>
+    <string name="access_desc">When on, shows a handle at the screen edge even during games. Huawei\'s game space blocks other apps\' floating windows, so this permission is used to show it. It never reads screen text.</string>
+    <string-array name="shape_names">
+        <item>Wide</item>
+        <item>3:2</item>
+        <item>Square</item>
+        <item>3:4</item>
+        <item>Tall</item>
+    </string-array>
+    <string name="official_open_failed">Couldn\'t open the official app: %s</string>
+    <string name="official_space">Game Space</string>
+    <string name="official_turbo">Game Turbo</string>
+    <string name="notif_channel">Game panel</string>
+    <string name="notif_title">Game Turbo+ standby</string>
+    <string name="notif_text">Pull the edge handle to open apps</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+    <string name="notch">Avoid the notch</string>
+    <string name="notch_manual">Manual</string>
+    <string name="notch_off">Off</string>
+    <string name="notch_at">Position %d%%</string>
+    <string name="notch_len">Length %d%%</string>
+    <string name="notch_desc" formatted="false">In landscape, moves the handle and panel clear of the notch. Position runs left to right with the phone held upright.</string>
+    <string name="intro_on">ACTIVATED</string>
+    <string-array name="rate_names"><item>eco</item><item>Turbo+</item></string-array>
+</resources>

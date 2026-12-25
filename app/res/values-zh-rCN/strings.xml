@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">游戏涡轮+</string>
+    <string name="panel_switch">可拉出的面板</string>
+    <string name="settings">设置</string>
+    <string name="blackout_btn">息屏变暗</string>
+    <string name="game_show_btn">游戏中也显示</string>
+    <string name="official_turbo_btn">官方游戏空间</string>
+    <string name="search_hint">搜索应用（点按打开・长按固定/取消）</string>
+    <string name="edit">编辑</string>
+    <string name="done">完成</string>
+    <string name="open_shape">窗口形状</string>
+    <string name="open_panel_desc">打开游戏面板</string>
+    <string name="swipe_back">滑动返回</string>
+    <string name="close">关闭</string>
+    <string name="open_settings">打开设置</string>
+    <string name="open_settings_failed">无法打开设置</string>
+    <string name="overlay_perm_toast">请允许「游戏涡轮+」显示悬浮窗</string>
+    <string name="blackout_toast">已息屏变暗，滑动返回</string>
+    <string name="access_on_toast">已启用，游戏中也会显示把手</string>
+    <string name="access_message">华为游戏空间会在游戏中隐藏其他应用的悬浮窗。在无障碍中开启「游戏涡轮+」，即可在游戏中显示把手。不会读取屏幕文字。</string>
+    <string name="show_meter">显示仪表</string>
+    <string name="landscape_only">仅横屏时显示把手</string>
+    <string name="handle_left">把手放在左侧</string>
+    <string name="show_timing">把手显示时机</string>
+    <string name="mode_always">始终</string>
+    <string name="mode_game_only">仅游戏中</string>
+    <string name="mode_game_only_desc">仅在横屏（游戏中）时显示把手，无需开启无障碍。</string>
+    <string name="popup_shape">弹窗形状</string>
+    <string name="auto_desc">「自动」按应用自身的方向打开。</string>
+    <string name="size_label">大小 %d%%</string>
+    <string name="pin_space">把官方游戏空间放到桌面</string>
+    <string name="pin_toast">出现确认框时请点「添加」</string>
+    <string name="perm_needed_title">需要权限</string>
+    <string name="pin_perm_message">请在应用信息的「权限」中允许「桌面快捷方式」，然后重试。</string>
+    <string name="unpin_item">从列表移除</string>
+    <string name="pin_item">添加到列表</string>
+    <string name="pin_popup_home">把弹窗图标放到桌面</string>
+    <string name="open_failed">无法打开: %s</string>
+    <string name="charging">充电中</string>
+    <string name="unplugged">未连接</string>
+    <string name="battery">电池</string>
+    <string name="auto">自动</string>
+    <string name="access_label">游戏涡轮+（游戏中的把手）</string>
+    <string name="access_desc">开启后，即使在游戏中也会在屏幕边缘显示把手。华为游戏空间会拦截其他应用的悬浮窗，因此用此权限显示。不会读取屏幕文字。</string>
+    <string-array name="shape_names">
+        <item>横向</item>
+        <item>3:2</item>
+        <item>方形</item>
+        <item>3:4</item>
+        <item>纵向</item>
+    </string-array>
+    <string name="official_open_failed">无法打开官方应用: %s</string>
+    <string name="official_space">游戏空间</string>
+    <string name="official_turbo">游戏助手</string>
+    <string name="notif_channel">游戏面板</string>
+    <string name="notif_title">游戏涡轮+ 待机中</string>
+    <string name="notif_text">拉动屏幕边缘的把手即可打开应用</string>
+    <string name="tile_on">开</string>
+    <string name="tile_off">关</string>
+    <string name="notch">避开刘海</string>
+    <string name="notch_manual">手动</string>
+    <string name="notch_off">关闭</string>
+    <string name="notch_at">位置 %d%%</string>
+    <string name="notch_len">长度 %d%%</string>
+    <string name="notch_desc" formatted="false">横屏时让把手和面板避开刘海。位置以竖持时的左端为0%。</string>
+    <string name="intro_on">已启用</string>
+    <string-array name="rate_names"><item>eco</item><item>Turbo+</item></string-array>
+</resources>

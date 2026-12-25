@@ -1,0 +1,12 @@
+# 公開するのは自作のソースだけ。Huaweiから取り出したファイルと署名鍵は入れない
+/*
+!/.gitignore
+!/app/
+!/build.sh
+!/test_popup.sh
+!/README.md
+!/README.en.md
+*.jks
+*.keystore
+*.apk
+.DS_Store
