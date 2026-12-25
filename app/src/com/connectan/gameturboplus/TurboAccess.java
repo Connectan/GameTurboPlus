@@ -39,8 +39,7 @@ public class TurboAccess extends AccessibilityService {
         // 公式ゲームターボはゲームの上に窓を重ねるだけ。前景が変わったとは数えない
         if (pkg.equals(getPackageName()) || pkg.equals(Official.PKG)) return;
         if (!isActivity(pkg, e.getClassName())) return; // 通知欄・キーボード・浮遊窓など
-        Prefs prefs = new Prefs(this);
-        if (!isTarget(this, prefs, pkg) && isTarget(this, prefs, fg) && landscape()) {
+        if (!isTarget(this, pkg) && isTarget(this, fg) && landscape()) {
             next = pkg; // ゲームの上のポップアップかもしれない。画面が縦に戻ったら離れたとみなす
             return;
         }
@@ -85,19 +84,18 @@ public class TurboAccess extends AccessibilityService {
         if (!prefs.panel()) { overlay.removeAll(); return; }
         if (android.provider.Settings.canDrawOverlays(this)) { // 取っ手はPanelServiceが出す。ここは前景を知らせるだけ
             overlay.removeAll();
-            if (PanelService.instance != null) PanelService.instance.target(isTarget(this, prefs, fg));
+            if (PanelService.instance != null) PanelService.instance.target(isTarget(this, fg));
             return;
         }
         if (force) overlay.refresh();
-        boolean vis = prefs.showMode() == Prefs.ALWAYS || isTarget(this, prefs, fg) || missed();
-        Log.i("TurboPlus", "handle " + (vis ? "show" : "hide") + " fg=" + fg);
-        overlay.handleVisible(vis);
+        boolean game = isTarget(this, fg) || missed(); // 「常時」かどうかはOverlayが見る。ここで混ぜるとホームまでゲーム扱いになる
+        Log.i("TurboPlus", "game=" + game + " fg=" + fg);
+        overlay.handleVisible(game);
     }
 
-    /** 前景アプリを「ゲーム（取っ手を出す対象）」とみなすか。登録アプリ、またはゲーム属性のアプリ。 */
-    static boolean isTarget(Context c, Prefs prefs, String pkg) {
+    /** 前景アプリを「ゲーム（取っ手を出す対象）」とみなすか。ゲーム属性か、横画面固定のアプリ。アプリ列の登録は見ない（小窓で開く普通のアプリなので）。 */
+    static boolean isTarget(Context c, String pkg) {
         if (pkg == null) return false;
-        if (prefs.hasPackage(pkg)) return true;
         try {
             ApplicationInfo ai = c.getPackageManager().getApplicationInfo(pkg, 0);
             if (ai.category == ApplicationInfo.CATEGORY_GAME) return true;

@@ -17,4 +17,4 @@ build() { # モジュール 出力名
   "$BT/apksigner" sign --v4-signing-enabled false --ks release.jks --ks-pass pass:turboplus --out "dist/$2" "$o/aligned.apk"
   echo "dist/$2"
 }
-build app GameTurboPlus-3.15.apk
+build app GameTurboPlus-3.16.apk
